@@ -1,0 +1,16 @@
+body{
+    background-color: black;
+    height: 100vh;
+    color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    font-size: 80px;
+}
+
+div{
+    font-size: 50px;
+}
